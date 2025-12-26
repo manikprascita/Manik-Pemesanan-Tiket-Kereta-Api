@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Header */
+.header {
+  background-color: #34495e;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ecf0f1;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Button (Reusable) */
+.btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #2980b9;
+}
+
+/* Content */
+main {
+  padding: 20px;
+}
+
+/* Card (Reusable) */
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 300px;
+  margin-bottom: 15px;
+}
+
+/* Input */
+input {
+  padding: 8px;
+  width: 250px;
+  margin-bottom: 10px;
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  width: 300px;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  background-color: #34495e;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
